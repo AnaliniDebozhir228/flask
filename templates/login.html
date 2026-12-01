@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Вход</title>
+</head>
+<body>
+    <form method="post" action="/login">
+        <input type="email" name="log_name" placeholder="Введите почту" required>
+        <input type="password" name="log_pass" placeholder="Введите пароль" required>
+        <button type="submit">Подтвердить</button>
+    </form>
+    {% if error %}<p>{{ error }}</p>{% endif %}
+</body>
+</html>
