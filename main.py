@@ -69,7 +69,7 @@ if __name__ == "__main__":
     db = Database(
         os.getenv("DB_HOST", "localhost"),
         os.getenv("DB_USER", "root"),
-        os.getenv("DB_PASSWORD", ""),
+        os.getenv("DB_PASSWORD", "admin"),
         os.getenv("DB_NAME", "academy"),
     )
     app.run(host="127.0.0.1", port=8080, debug=False)
